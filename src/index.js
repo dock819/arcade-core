@@ -145,3 +145,5 @@ export function isMovable(board) {
 export function movePoints(board, direction) {
   return slideBoard(board, direction).points;
 }
+
+export * from './battleship.js';
