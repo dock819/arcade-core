@@ -2,10 +2,6 @@
 
 ## 1.1.1
 
-- Shorter Battleship section in the README.
-
-## 1.1.0
-
 - Added Battleship: `createRandomBoard`, `isValidShot`, `updateBoard` and `isGameComplete`.
 
 ## 1.0.1
