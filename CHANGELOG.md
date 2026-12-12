@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.1
+
+- Simplified The Mind code. Removed the unused `removePlayer`, `activePlayerCount` and `lowestCard`.
+
+## 1.2.0
+
+- Added The Mind: `dealLevel`, `createGame`, `playCard`, `nextLevel`, `removePlayer`, `isLevelComplete`, `isGameOver`, `getPlayerView` and `lowestCard`.
+- No changes to 2048 or Battleship, so 1.1.x users can upgrade safely.
+
 ## 1.1.1
 
 - Added Battleship: `createRandomBoard`, `isValidShot`, `updateBoard` and `isGameComplete`.

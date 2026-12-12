@@ -147,3 +147,4 @@ export function movePoints(board, direction) {
 }
 
 export * from './battleship.js';
+export * from './the-mind.js';
